@@ -5,9 +5,11 @@ Welcome to the CreativeCraft wiki!
 使用营火烧炼10秒，可获得产物1个苹果，用于增加生存模式苹果物品的额外产量
 ### [金制食物细表](https://github.com/H-Ajuu/CreativeCraft/wiki/%E9%87%91%E5%88%B6%E9%A3%9F%E7%89%A9)
 ### 末影珍珠块
+![](https://github.com/H-Ajuu/CreativeCraft/blob/master/src/main/resources/assets/creativecraft/textures/block/ender_pearl_block.png)  
 破坏后有概率掉落潜影壳，极小概率掉落龙首或龙蛋！
 |掉落物|末影珍珠块|潜影壳|龙首|龙蛋|
 |-|-|-|-|-|
 |概率|88%|10%|1%|1%|
 ### 附魔书
+![](https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/5/55/Enchanted_Book.gif/revision/latest?cb=20200607054226)  
 _相关物品可能存在bug，暂无说明_
