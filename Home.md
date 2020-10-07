@@ -1,8 +1,8 @@
 Welcome to the CreativeCraft wiki!
 ### 苹果树枝捆
 ![](https://github.com/H-Ajuu/CreativeCraft/blob/master/src/main/resources/assets/creativecraft/textures/item/apple_branch_bundle.png)  
-4橡木树叶或深色橡木树叶+1丝线，无序合成
-使用营火烧炼10秒，可获得产物1个苹果，用于增加生存模式苹果物品的额外产量
+4橡木树叶或深色橡木树叶+1丝线，无序合成。  
+使用营火烧炼10秒，可获得产物1个苹果，用于增加生存模式苹果物品的额外产量。
 ### [金制食物细表](https://github.com/H-Ajuu/CreativeCraft/wiki/%E9%87%91%E5%88%B6%E9%A3%9F%E7%89%A9)
 ### 末影珍珠块
 ![](https://github.com/H-Ajuu/CreativeCraft/blob/master/src/main/resources/assets/creativecraft/textures/block/ender_pearl_block.png)  
@@ -12,4 +12,7 @@ Welcome to the CreativeCraft wiki!
 |概率|88%|10%|1%|1%|
 ### 附魔书
 ![](https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/5/55/Enchanted_Book.gif/revision/latest?cb=20200607054226)  
-_相关物品可能存在bug，暂无说明_
+_相关物品可能存在bug，暂无说明。_
+### 英雄之证
+![](https://github.com/H-Ajuu/CreativeCraft/blob/master/src/main/resources/assets/creativecraft/textures/item/proof_of_hero.png)  
+手持或放于背包中可获得“村庄英雄”效果，右键使用物品可更改效果等级。  
