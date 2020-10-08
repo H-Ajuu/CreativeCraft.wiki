@@ -13,6 +13,7 @@ Welcome to the CreativeCraft wiki!
 ### 附魔书
 ![](https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/5/55/Enchanted_Book.gif/revision/latest?cb=20200607054226)  
 _相关物品可能存在bug，暂无说明。_
-### 英雄之证
-![](https://github.com/H-Ajuu/CreativeCraft/blob/master/src/main/resources/assets/creativecraft/textures/item/proof_of_hero.png)  
-手持或放于背包中可获得“村庄英雄”效果，右键使用物品可更改效果等级。  
+### 英雄之证&不祥之印
+![](https://github.com/H-Ajuu/CreativeCraft/blob/master/src/main/resources/assets/creativecraft/textures/item/proof_of_hero.png)
+![](https://github.com/H-Ajuu/CreativeCraft/blob/master/src/main/resources/assets/creativecraft/textures/item/ominous_of_seal.png)  
+手持或放于背包中可获得“村庄英雄”/“不祥之兆”效果，右键使用物品可更改效果等级。  
