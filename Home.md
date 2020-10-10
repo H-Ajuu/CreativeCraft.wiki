@@ -17,3 +17,5 @@ _相关物品可能存在bug，暂无说明。_
 ![](https://github.com/H-Ajuu/CreativeCraft/blob/master/src/main/resources/assets/creativecraft/textures/item/proof_of_hero.png)
 ![](https://github.com/H-Ajuu/CreativeCraft/blob/master/src/main/resources/assets/creativecraft/textures/item/ominous_of_seal.png)  
 手持或放于背包中可获得“村庄英雄”/“不祥之兆”效果，右键使用物品可更改效果等级。  
+**英雄之证无序合成配方：** 钟+白旗帜+铁剑+弓+铁块+虞美人  
+**不祥之印无序合成配方：** 不死图腾+黑旗帜+铁斧+弩+鞍+玻璃瓶
